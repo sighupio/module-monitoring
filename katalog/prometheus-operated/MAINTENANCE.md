@@ -18,6 +18,7 @@ To prepare a new release of this package:
 3. Remove from `kubernetes-monitoring-rules.yml` the `CPUThrottlingHigh` alert.
 
 4. Move `KubeClientCertificateExpiration`, `KubeSchedulerDown` and `KubeControllerManagerDown` alerts from `kubernetes-monitoring-rules.yml` to `configs/kubeadm/rules.yml`.
+   Run `katalog/tests/kubeadm-only-alerts.sh` to verify it, CI runs it too.
 
 5. Sync the new image to our registry in the [`monitoring` images.yaml file container-image-sync repository](https://github.com/sighupio/container-image-sync/blob/main/modules/monitoring/images.yml).
 
