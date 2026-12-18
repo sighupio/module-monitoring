@@ -184,6 +184,7 @@ steps:
         mise use promtool@2.54.1 yq@4.43.1
         eval "$(mise activate bash --shims)"
       - bash katalog/tests/promtool.sh
+      - bash katalog/tests/kubeadm-only-alerts.sh
     when:
       event:
         - push
